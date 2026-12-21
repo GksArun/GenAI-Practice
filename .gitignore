@@ -10,6 +10,7 @@ env/
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
 # Test and tool caches
 .pytest_cache/

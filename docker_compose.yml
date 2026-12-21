@@ -1,0 +1,11 @@
+services:
+  pdf-rag-app:
+    build:
+      context: ./LangChain
+      dockerfile: Dockerfile
+    ports:
+      - "8501:8501"
+    env_file:
+      - ./.env
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
